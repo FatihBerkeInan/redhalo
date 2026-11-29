@@ -1,0 +1,62 @@
+[
+  {
+    "battery_V": 6,
+    "cap_uF": 1.0,
+    "R_scale": 1,
+    "frequency_Hz": 1.0241807581231166,
+    "LED_on_current_mA": 1.631129739410669,
+    "max_bank_current_mA": 19.992555402038395,
+    "cycles_checked": 9,
+    "result": "PASS"
+  },
+  {
+    "battery_V": 7.5,
+    "cap_uF": 1.0,
+    "R_scale": 1,
+    "frequency_Hz": 1.019155001150856,
+    "LED_on_current_mA": 2.2777255922654045,
+    "max_bank_current_mA": 27.906691771299762,
+    "cycles_checked": 9,
+    "result": "PASS"
+  },
+  {
+    "battery_V": 9,
+    "cap_uF": 1.0,
+    "R_scale": 1,
+    "frequency_Hz": 1.0143071310985226,
+    "LED_on_current_mA": 2.928321600145014,
+    "max_bank_current_mA": 36.00097463174521,
+    "cycles_checked": 9,
+    "result": "PASS"
+  },
+  {
+    "battery_V": 9.6,
+    "cap_uF": 1.0,
+    "R_scale": 1,
+    "frequency_Hz": 1.0130788098054742,
+    "LED_on_current_mA": 3.189775772374363,
+    "max_bank_current_mA": 39.301610239011985,
+    "cycles_checked": 9,
+    "result": "PASS"
+  },
+  {
+    "battery_V": 9,
+    "cap_uF": 0.7,
+    "R_scale": 0.99,
+    "frequency_Hz": 1.4667881304349437,
+    "LED_on_current_mA": 2.930569349533017,
+    "max_bank_current_mA": 36.17017366897437,
+    "cycles_checked": 14,
+    "result": "PASS"
+  },
+  {
+    "battery_V": 9,
+    "cap_uF": 1.2,
+    "R_scale": 1.01,
+    "frequency_Hz": 0.837653387339213,
+    "LED_on_current_mA": 2.9279205040094944,
+    "max_bank_current_mA": 35.48779971290483,
+    "cycles_checked": 7,
+    "result": "PASS"
+  }
+]

@@ -1,0 +1,24 @@
+RED HALO REV A - FABRICATION NOTES
+
+Physical PCB: SINGLE SIDED, ONE COPPER LAYER ONLY.
+100.0 mm diameter circular profile, no internal cutouts.
+FR-4, nominal 1.6 mm finished thickness, 35 um (1 oz) copper.
+Top copper only. No back copper, no plated holes, no nonplated holes,
+no vias, no wire jumpers, and no through-hole components.
+Green solder mask and white legend on top. Lead-free HASL or ENIG finish.
+Minimum designed trace width: 0.25 mm. Design clearance: 0.15 mm.
+
+Gerbers are viewed from the TOP; do not mirror the front copper.
+RedHalo-F_Cu.gtl         Top copper - the ONLY copper file
+RedHalo-F_Mask.gts       Top solder mask openings
+RedHalo-F_Silkscreen.gto Top legend
+RedHalo-Edge_Cuts.gm1    Routed circular board profile
+RedHalo-F_Paste.gtp      Optional top stencil; NOT another copper layer
+
+There is intentionally NO drill file because this board has ZERO holes.
+There is intentionally NO bottom copper Gerber. Manufacture a true
+single-sided board; do not substitute a two-sided board without agreement.
+The KiCad editor retains an unused B.Cu entry internally; it has no copper.
+The optional KiCad Gerber job was omitted because its default stackup
+describes two copper layers. These notes define the intended stackup.
+The outline tool stroke is 0.05 mm; route on its centerline for 100 mm OD.

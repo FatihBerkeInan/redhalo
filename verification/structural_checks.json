@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "pcb_components": 36,
+  "purchased_SMD_components": 34,
+  "SMD_pads": 77,
+  "tracks": 473,
+  "used_copper_layers": [
+    "F.Cu"
+  ],
+  "vias": 0,
+  "drilled_holes": 0,
+  "through_hole_pads": 0,
+  "board_diameter_mm": 100,
+  "minimum_track_mm": 0.25,
+  "design_clearance_mm": 0.15,
+  "ERC_errors": 0,
+  "ERC_warnings": 0,
+  "DRC_errors": 0,
+  "DRC_warnings": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "independent_netlist_comparison": "PASS",
+  "LED_ring_geometry": "PASS",
+  "gerber_structure": "PASS"
+}

@@ -1,0 +1,13 @@
+References,Quantity,Specification,Package,Suggested manufacturer part,Assembly note
+D1-D12,12,"Red LED, 2.0x1.25mm",0805,Kingbright APT2012EC,Cathode pin 1 faces toward board center
+R1-R12,12,"2.2k ohm, 1%, >=0.125W",0805,Yageo RC0805FR-072K2L,One current limiter per LED
+"R13,R15",2,"100k ohm, 1%, >=0.125W",0805,Yageo RC0805FR-07100KL,R13 charge resistor; R15 gate pulldown
+R14,1,"680k ohm, 1%, >=0.125W",0805,Yageo RC0805FR-07680KL,Timing resistor
+C1,1,"1uF, 25V, X7R, 10%",0805,KEMET C0805C105K3RAC,Nonpolar; capacitance under DC bias affects flash rate
+C2,1,"10nF, >=25V, X7R",0805,Generic 0805 10nF X7R,Control pin bypass; nonpolar
+C3,1,"100nF, >=25V, X7R",0805,Generic 0805 100nF X7R,Supply bypass; nonpolar
+C4,1,"10uF, 25V, X7R, 10%",1206,Murata GRM31CR71E106KA12L,"Supply reservoir; ceramic, nonpolar"
+U1,1,CMOS 555 timer,"SOIC-8 3.9x4.9mm, 1.27mm pitch",Texas Instruments TLC555IDR,Use CMOS TLC555; pin 1 marker must match assembly drawing
+Q1,1,"N-channel MOSFET, 60V",SOT-23,"Nexperia 2N7002,215",Pin 1 gate; pin 2 source; pin 3 drain
+D13,1,"Schottky diode, 40V, 0.2A",SOD-123,Diodes Inc. SD103AW-7-F,Band/cathode toward VCC (left on board)
+External battery clip,1,9V PP3 snap with insulated wire leads,External,Generic PP3 battery clip,Red wire to J1 (+9V); black wire to J2 (BAT -)
